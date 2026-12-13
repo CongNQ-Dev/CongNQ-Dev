@@ -2,8 +2,6 @@
   <img src="svg/banner.svg" width="100%" alt="Cong Nguyen - Full Stack Engineer" />
 </p>
 
-<h1 align="center">Hi, I'm Cong Nguyen 👋</h1>
-<h3 align="center">Full Stack Engineer · Mobile · Backend · AI-driven workflows</h3>
 
 <p align="center">
   <i>"Make it work, make it right, make it fast."</i>
