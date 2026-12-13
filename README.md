@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="svg/congnguyendev.svg" width="100%" alt="Cong Nguyen" />
+  <img src="svg/banner.svg" width="100%" alt="Cong Nguyen - Full Stack Engineer" />
 </p>
 
 <h1 align="center">Hi, I'm Cong Nguyen 👋</h1>
