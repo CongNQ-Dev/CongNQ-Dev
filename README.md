@@ -8,7 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-five-self-82.vercel.app"><img src="https://img.shields.io/badge/Portfolio-f5a623?style=for-the-badge&logo=vercel&logoColor=111111" alt="Portfolio"/></a>
+  <a href="https://congnguyen.vercel.app"><img src="https://img.shields.io/badge/Portfolio-f5a623?style=for-the-badge&logo=vercel&logoColor=111111" alt="Portfolio"/></a>
+  <a href="https://congnguyen.vercel.app/cv"><img src="https://img.shields.io/badge/Resume-333333?style=for-the-badge&logo=readdotcv&logoColor=f5a623" alt="Resume"/></a>
   <a href="https://www.linkedin.com/in/cong-nguyen-7555a9269/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:congnguyen.working@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=f5a623" alt="Email"/></a>
 </p>
@@ -17,7 +18,7 @@
 
 ### 🚀 About me
 
-- 💼 **4+ years** building production apps — Flutter & React Native mobile, Go / FastAPI / .NET backends, React & Next.js web.
+- 💼 **3+ years** building production apps — Flutter & React Native mobile, Go / FastAPI / .NET backends, React & Next.js web.
 - 🏢 Currently **Full Stack Engineer @ [Shift Asia](https://shiftasia.com)** (Apr 2025 – now), working on Japanese products shipped on the App Store & Google Play.
 - 🤖 Building **AI-driven SDLC harnesses** with Claude Code, Codex and MCP — one command takes a ticket from spec → plan → code → review → Draft PR across multiple repos.
 - 🎓 B.Sc. Software Engineering — **FPT University**.
@@ -65,7 +66,7 @@
 | **HR Web** — eOffice HR system | Employee, leave & review workflows, offer-letter generation | React · TypeScript · ASP.NET Core · AWS ECS |
 | **[Portfolio](https://github.com/CongNQ-Dev/portfolio)** | Monorepo with clean architecture | Next.js 15 · NestJS · Prisma · PostgreSQL |
 
-➡️ More details on my [portfolio](https://portfolio-five-self-82.vercel.app).
+➡️ More details on my [portfolio](https://congnguyen.vercel.app).
 
 ---
 
