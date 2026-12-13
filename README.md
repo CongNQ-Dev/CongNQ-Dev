@@ -1,50 +1,86 @@
-<!-- congnguyendev -->
-<a href="#" target="_blank">
-  <img src="svg/congnguyendev.svg" width="1200" alt="" />
-</a>
+<p align="center">
+  <img src="svg/congnguyendev.svg" width="100%" alt="Cong Nguyen" />
+</p>
 
-<h2 align="center">🛠 Technologies and Tools 🛠</h2>
-<br>
-<!-- https://simpleicons.org/ -->
-<span><img src="https://img.shields.io/badge/JavaScript-282C34?logo=javascript&logoColor=F7DF1E" alt="JavaScript logo" title="JavaScript" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/TypeScript-282C34?logo=typescript&logoColor=3178C6" alt="TypeScript logo" title="TypeScript" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/ReactJS-282C34?logo=react&logoColor=61DAFB" alt="ReactJS logo" title="ReactJS" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/Redux-282C34?logo=redux&logoColor=764ABC" alt="Redux logo" title="Redux" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/Vue.js-282C34?logo=vue.js&logoColor=4FC08D" alt="Vue.js logo" title="Vue.js" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/Nuxt.js-282C34?logo=nuxt.js&logoColor=4FC08D" alt="Nuxt.js logo" title="Nuxt.js" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/Node.js-282C34?logo=node.js&logoColor=00F200" alt="Node.js logo" title="Node.js" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/Express-282C34?logo=express&logoColor=FFFFFF" alt="Express.js logo" title="Express.js" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/MongoDB-282C34?logo=mongodb&logoColor=47A248" alt="MongoDB logo" title="MongoDB" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/Tailwind%20CSS-282C34?logo=tailwind-css&logoColor=38B2AC" alt="TailwindCSS logo" title="TailwindCSS" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/Three.js-282C34?logo=three.js&logoColor=FFFFFF" alt="Three.js logo" title="Three.js" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/HTML5-282C34?logo=html5&logoColor=E34F26" alt="HTML5 logo" title="HTML5" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/CSS3-282C34?logo=css3&logoColor=1572B6" alt="CSS3 logo" title="CSS3" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/Sass-282C34?logo=sass&logoColor=CC6699" alt="SASS logo" title="SASS" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/Bootstrap-282C34?logo=bootstrap&logoColor=7952B3" alt="Bootstrap logo" title="Bootstrap" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/ESLint-282C34?logo=eslint&logoColor=4B32C3" alt="ESLint logo" title="ESLint" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/git-282C34?logo=git&logoColor=F05032" alt="git logo" title="git" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/VS%20Code-282C34?logo=visual-studio-code&logoColor=007ACC" alt="Visual Studio Code logo" title="Visual Studio Code" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/Firebase-282C34?logo=firebase&logoColor=FFCA28" alt="Firebase logo" title="Firebase" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/WordPress-282C34?logo=wordPress&logoColor=21759B" alt="WordPress logo" title="WordPress" height="25" /></span>
-&nbsp;
+<h1 align="center">Hi, I'm Cong Nguyen 👋</h1>
+<h3 align="center">Full Stack Engineer · Mobile · Backend · AI-driven workflows</h3>
 
-<br>
+<p align="center">
+  <i>"Make it work, make it right, make it fast."</i>
+</p>
+
+<p align="center">
+  <a href="https://portfolio-five-self-82.vercel.app"><img src="https://img.shields.io/badge/Portfolio-f5a623?style=for-the-badge&logo=vercel&logoColor=111111" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/cong-nguyen-7555a9269/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:congnguyen.working@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=f5a623" alt="Email"/></a>
+</p>
+
+---
+
+### 🚀 About me
+
+- 💼 **4+ years** building production apps — Flutter & React Native mobile, Go / FastAPI / .NET backends, React & Next.js web.
+- 🏢 Currently **Full Stack Engineer @ [Shift Asia](https://shiftasia.com)** (Apr 2025 – now), working on Japanese products shipped on the App Store & Google Play.
+- 🤖 Building **AI-driven SDLC harnesses** with Claude Code, Codex and MCP — one command takes a ticket from spec → plan → code → review → Draft PR across multiple repos.
+- 🎓 B.Sc. Software Engineering — **FPT University**.
+- 📍 Ho Chi Minh City, Viet Nam.
+
+---
+
+### 🛠 Tech stack
+
+**Mobile**
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,react,swift,androidstudio" />
+</p>
+
+**Backend**
+<p>
+  <img src="https://skillicons.dev/icons?i=go,python,fastapi,dotnet,cs,php,graphql,nodejs,nestjs" />
+</p>
+
+**Web frontend**
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,redux,tailwind" />
+</p>
+
+**Database · Cloud · DevOps**
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,firebase,prisma,docker,aws,vercel,githubactions" />
+</p>
+
+**AI tools:** Claude Code · Codex · MCP · GitHub Copilot
+
+---
+
+### 💼 Featured work
+
+| Project | What I did | Stack |
+|---|---|---|
+| **BUMP** — Video content app<br/>[App Store](https://apps.apple.com/app/id1630710367) · [Google Play](https://play.google.com/store/apps/details?id=com.emole.bump) | Player & subscription reliability, idempotent reward flows, admin campaign tooling, AWS ECS deploys | Flutter · Riverpod · Go · GraphQL · Next.js · MySQL |
+| **BUMP AI Harness** | `/aiflow <TICKET-ID>` drives a ticket through spec → plan → code → review → Draft PR across mobile, backend & admin repos | Claude Code · Codex · Python · MCP |
+| **H¹T SDLC Harness** | 17 Claude Code skills + 18 slash commands, spec-driven & auditable; used end-to-end on real tickets | Claude Code · MCP · React Native · TDD |
+| **H¹T** — Office seat reservation<br/>[App Store](https://apps.apple.com/jp/app/h-t/id1537360714) · [Google Play](https://play.google.com/store/apps/details?id=com.nomura.h1t.mobile) | Map-based booking & digital door unlock | React Native · MobX · Google Maps |
+| **UP-T Talk / UP-T Talent**<br/>[Talk](https://apps.apple.com/vn/app/id6443553469) · [Talent](https://apps.apple.com/vn/app/up-t-talent/id6444641726) | Live idol video events, in-app purchases, VIP subscriptions | Flutter · Agora · WebSocket · Firebase |
+| **HD Saison** — Consumer loans<br/>[App Store](https://apps.apple.com/vn/app/hd-saison/id1589425903) | Biometric auth, face detection, OCR & full eKYC flow | Flutter · BLoC · eKYC |
+| **Beaverly** — AI SR&ED platform | AI claim analysis, multi-tenant workspace, admin evidence panel | FastAPI · PostgreSQL · OpenAI · React |
+| **HR Web** — eOffice HR system | Employee, leave & review workflows, offer-letter generation | React · TypeScript · ASP.NET Core · AWS ECS |
+| **[Portfolio](https://github.com/CongNQ-Dev/portfolio)** | Monorepo with clean architecture | Next.js 15 · NestJS · Prisma · PostgreSQL |
+
+➡️ More details on my [portfolio](https://portfolio-five-self-82.vercel.app).
+
+---
+
+### 📈 Experience
+
+- **Shift Asia** — Full Stack Engineer · *Apr 2025 – Present* · Hybrid, HCMC
+- **Futurify** — Full Stack Engineer · *Feb 2023 – Apr 2025* · Remote
+
+---
+
+### 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=CongNQ-Dev&show_icons=true&hide_border=true&bg_color=111111&title_color=f5a623&icon_color=f5a623&text_color=cccccc" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CongNQ-Dev&layout=compact&hide_border=true&bg_color=111111&title_color=f5a623&text_color=cccccc" />
+</p>
