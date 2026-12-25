@@ -30,25 +30,52 @@
 
 **Mobile**
 <p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,react,swift,androidstudio" />
+  <a href="https://docs.flutter.dev"><img src="https://skillicons.dev/icons?i=flutter" width="48" height="48" alt="flutter" /></a>
+  <a href="https://dart.dev/guides"><img src="https://skillicons.dev/icons?i=dart" width="48" height="48" alt="dart" /></a>
+  <a href="https://react.dev"><img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="react" /></a>
+  <a href="https://www.swift.org/documentation/"><img src="https://skillicons.dev/icons?i=swift" width="48" height="48" alt="swift" /></a>
+  <a href="https://developer.android.com/studio/intro"><img src="https://skillicons.dev/icons?i=androidstudio" width="48" height="48" alt="androidstudio" /></a>
 </p>
 
 **Backend**
 <p>
-  <img src="https://skillicons.dev/icons?i=go,python,fastapi,dotnet,cs,php,graphql,nodejs,nestjs" />
+  <a href="https://go.dev/doc/"><img src="https://skillicons.dev/icons?i=go" width="48" height="48" alt="go" /></a>
+  <a href="https://docs.python.org/3/"><img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="python" /></a>
+  <a href="https://fastapi.tiangolo.com"><img src="https://skillicons.dev/icons?i=fastapi" width="48" height="48" alt="fastapi" /></a>
+  <a href="https://learn.microsoft.com/aspnet/core"><img src="https://skillicons.dev/icons?i=dotnet" width="48" height="48" alt="dotnet" /></a>
+  <a href="https://learn.microsoft.com/dotnet/csharp/"><img src="https://skillicons.dev/icons?i=cs" width="48" height="48" alt="cs" /></a>
+  <a href="https://www.php.net/docs.php"><img src="https://skillicons.dev/icons?i=php" width="48" height="48" alt="php" /></a>
+  <a href="https://graphql.org/learn/"><img src="https://skillicons.dev/icons?i=graphql" width="48" height="48" alt="graphql" /></a>
+  <a href="https://nodejs.org/docs/latest/api/"><img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="nodejs" /></a>
+  <a href="https://docs.nestjs.com"><img src="https://skillicons.dev/icons?i=nestjs" width="48" height="48" alt="nestjs" /></a>
 </p>
 
 **Web frontend**
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,redux,tailwind" />
+  <a href="https://www.typescriptlang.org/docs/"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="ts" /></a>
+  <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="js" /></a>
+  <a href="https://react.dev"><img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="react" /></a>
+  <a href="https://nextjs.org/docs"><img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="nextjs" /></a>
+  <a href="https://vite.dev/guide/"><img src="https://skillicons.dev/icons?i=vite" width="48" height="48" alt="vite" /></a>
+  <a href="https://redux.js.org"><img src="https://skillicons.dev/icons?i=redux" width="48" height="48" alt="redux" /></a>
+  <a href="https://tailwindcss.com/docs"><img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="tailwind" /></a>
 </p>
 
 **Database · Cloud · DevOps**
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,firebase,prisma,docker,aws,vercel,githubactions" />
+  <a href="https://www.postgresql.org/docs/"><img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="postgres" /></a>
+  <a href="https://dev.mysql.com/doc/"><img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="mysql" /></a>
+  <a href="https://www.mongodb.com/docs/"><img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="mongodb" /></a>
+  <a href="https://supabase.com/docs"><img src="https://skillicons.dev/icons?i=supabase" width="48" height="48" alt="supabase" /></a>
+  <a href="https://firebase.google.com/docs"><img src="https://skillicons.dev/icons?i=firebase" width="48" height="48" alt="firebase" /></a>
+  <a href="https://www.prisma.io/docs"><img src="https://skillicons.dev/icons?i=prisma" width="48" height="48" alt="prisma" /></a>
+  <a href="https://docs.docker.com"><img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="docker" /></a>
+  <a href="https://docs.aws.amazon.com"><img src="https://skillicons.dev/icons?i=aws" width="48" height="48" alt="aws" /></a>
+  <a href="https://vercel.com/docs"><img src="https://skillicons.dev/icons?i=vercel" width="48" height="48" alt="vercel" /></a>
+  <a href="https://docs.github.com/actions"><img src="https://skillicons.dev/icons?i=githubactions" width="48" height="48" alt="githubactions" /></a>
 </p>
 
-**AI tools:** Claude Code · Codex · MCP · GitHub Copilot
+**AI tools:** [Claude Code](https://code.claude.com/docs) · [Codex](https://developers.openai.com/codex) · [MCP](https://modelcontextprotocol.io/docs) · [GitHub Copilot](https://docs.github.com/copilot)
 
 ---
 

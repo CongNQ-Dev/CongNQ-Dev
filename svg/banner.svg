@@ -45,12 +45,12 @@
     <circle cx="704" cy="80" r="6" fill="#ff5f56"/><circle cx="724" cy="80" r="6" fill="#ffbd2e"/><circle cx="744" cy="80" r="6" fill="#27c93f"/>
     <line x1="680" y1="102" x2="1136" y2="102" stroke="#333333"/>
     <g class="mono">
-      <text x="704" y="134" fill="#ffffff"><tspan fill="#f5a623">$</tspan> /aiflow &lt;TICKET-ID&gt;</text>
-      <g class="step s1"><text x="704" y="166" fill="#cccccc"><tspan fill="#27c93f">✓</tspan> spec written</text></g>
-      <g class="step s2"><text x="704" y="192" fill="#cccccc"><tspan fill="#27c93f">✓</tspan> plan approved</text></g>
-      <g class="step s3"><text x="704" y="218" fill="#cccccc"><tspan fill="#27c93f">✓</tspan> code + tests</text></g>
-      <g class="step s4"><text x="704" y="244" fill="#cccccc"><tspan fill="#27c93f">✓</tspan> review passed</text></g>
-      <g class="step s5"><text x="704" y="270" fill="#f5a623">→ Draft PR ready</text><rect class="cursor" x="872" y="256" width="9" height="17" fill="#f5a623"/></g>
+      <text x="704" y="134" fill="#ffffff"><tspan fill="#f5a623">$</tspan> while true; do life; done</text>
+      <g class="step s1"><text x="704" y="166" fill="#cccccc"><tspan fill="#27c93f">✓</tspan> eat</text></g>
+      <g class="step s2"><text x="704" y="192" fill="#cccccc"><tspan fill="#27c93f">✓</tspan> code</text></g>
+      <g class="step s3"><text x="704" y="218" fill="#cccccc"><tspan fill="#27c93f">✓</tspan> sleep</text></g>
+      <g class="step s4"><text x="704" y="244" fill="#cccccc"><tspan fill="#27c93f">✓</tspan> coffee</text></g>
+      <g class="step s5"><text x="704" y="270" fill="#f5a623">↻ repeat ∞</text><rect class="cursor" x="816" y="256" width="9" height="17" fill="#f5a623"/></g>
     </g>
   </g>
 </svg>
